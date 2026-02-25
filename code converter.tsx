@@ -3,7 +3,7 @@ import { ChevronDown, ArrowRight, Code, Loader2 } from 'lucide-react';
 
 const TRANSLATIONS = {
   "en-US": {
-    "appTitle": "CodeVerter",
+    "appTitle": "CodeNater",
     "appSubtitle": "Programming Language Converter",
     "sourceLanguagePlaceholder": "Source Language",
     "targetLanguagePlaceholder": "Target Language",
